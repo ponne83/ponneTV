@@ -1,5 +1,5 @@
 更新时间,#genre#
-2026-12-02 23:38,https://gcore.jsdelivr.net/gh/ponne83/ponneTV@main/assets/update.mp4
+2026-12-02 23:48,https://raw.githubusercontent.com/ponne83/ponneTV/main/assets/update.mp4
 江西地方台,#genre#
 江西卫视,http://183.207.248.71/cntv/live1/jiangxistv/jiangxistv#http://183.207.248.71/gitv/live1/JXWS/JXWS#http://124.90.45.52:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0#http://61.136.172.236:9901/tsfile/live/0138_1.m3u8#http://61.136.172.236:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0#http://58.57.40.22:9901/tsfile/live/1043_1.m3u8#http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0#http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub#http://sagrad.org:8181/3m1080p/jxws.m3u8#http://60.187.246.34:85/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0#http://204.12.221.218:8181/3m1080p/jxws.m3u8#http://198.204.228.26/live/jxwshd.m3u8#http://107.150.60.122/live/jxwshd.m3u8#http://192.151.150.154/live/jxwshd.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd#https://iptv.catvod.com/catvod.php?id=jxws
 江西都市,http://192.151.150.154/live/jxtv2.m3u8
