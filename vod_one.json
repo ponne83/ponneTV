@@ -2,7 +2,7 @@
  "sites": [
   {
    "key": "s0001",
-   "name": "百度资源(切)",
+   "name": "百度资源",
    "type": 1,
    "api": "https://api.apibdzy.com/api.php/provide/vod/",
    "searchable": 1
@@ -11,19 +11,19 @@
    "key": "s0002",
    "name": "💝分享爬虫",
    "type": 1,
-   "api": "https://dy.7772888.xyz/api.php/tvbox/",
+   "api": "https://dy.7772888.xyz/api.php/tvbox",
    "searchable": 1
   },
   {
    "key": "s0003",
-   "name": "影视 • 非凡[直连]",
+   "name": "影视 • 非凡",
    "type": 1,
    "api": "http://ffzy.tv/api.php/provide/vod/",
    "searchable": 1
   },
   {
    "key": "s0004",
-   "name": "红牛资源(切)",
+   "name": "红牛资源",
    "type": 1,
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "searchable": 1
@@ -40,20 +40,6 @@
    "name": "🦊火狐采集",
    "type": 1,
    "api": "https://hhzyapi.com/api.php/provide/vod/",
-   "searchable": 1
-  },
-  {
-   "key": "s0007",
-   "name": "森林",
-   "type": 1,
-   "api": "https://slapibf.com/api.php/provide/vod/",
-   "searchable": 1
-  },
-  {
-   "key": "s0008",
-   "name": "155",
-   "type": 1,
-   "api": "https://155api.com/api.php/provide/vod/",
    "searchable": 1
   }
  ]
