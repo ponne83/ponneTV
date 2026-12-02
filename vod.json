@@ -126,11 +126,11 @@
   },
   {
    "name": "⚡聚合┃17站",
-   "url": "https://cdn.jsdelivr.net/gh/ponne83/ponneTV@main/vod_one.json"
+   "url": "https://gcore.jsdelivr.net/gh/ponne83/ponneTV@main/vod_one.json"
   },
   {
    "name": "⚡短剧┃8平台",
-   "url": "https://cdn.jsdelivr.net/gh/ponne83/ponneTV@main/vod_duanju.json"
+   "url": "https://gcore.jsdelivr.net/gh/ponne83/ponneTV@main/vod_duanju.json"
   }
  ],
  "lives": [
@@ -140,7 +140,7 @@
     {
      "name": "2026-12-01 10:02",
      "urls": [
-      "https://fastly.jsdelivr.net/gh/ponne83/ponneTV@main/assets/update.mp4"
+      "https://gcore.jsdelivr.net/gh/ponne83/ponneTV@main/assets/update.mp4"
      ]
     }
    ]
