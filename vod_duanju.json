@@ -2,74 +2,45 @@
  "sites": [
   {
    "key": "s0001",
-   "name": "🌟｜聚合｜热播短剧",
-   "type": 3,
-   "api": "csp_JuheShortDrama",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
+   "name": "🥑｜量子｜短剧",
+   "type": 1,
+   "api": "https://lzizy1.com/api.php/provide/vod/",
+   "searchable": 1
   },
   {
    "key": "s0002",
-   "name": "🍎｜红果｜短剧",
-   "type": 3,
-   "api": "csp_HgdhAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "ext": "Hgdh"
+   "name": "💝｜分享迷你｜短剧",
+   "type": 1,
+   "api": "http://qp.69mini.com/api.php/provide/vod/",
+   "searchable": 1
   },
   {
    "key": "s0003",
-   "name": "🌱｜星芽｜短剧",
-   "type": 3,
-   "api": "csp_ShortXingya",
-   "genre": "shortdrama",
-   "searchable": 1,
-   "quickSearch": 1
+   "name": "💖｜U酷｜短剧",
+   "type": 1,
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+   "searchable": 1
   },
   {
    "key": "s0004",
-   "name": "🦛｜河马｜短剧",
-   "type": 3,
-   "api": "csp_ShortHema",
-   "genre": "shortdrama",
-   "searchable": 1,
-   "quickSearch": 1
+   "name": "🎏｜百度｜短剧",
+   "type": 1,
+   "api": "https://api.apibdzy.com/api.php/provide/vod/",
+   "searchable": 1
   },
   {
    "key": "s0005",
-   "name": "🐱｜七猫｜短剧",
-   "type": 3,
-   "api": "csp_ShortQimao",
-   "genre": "shortdrama",
-   "searchable": 1,
-   "quickSearch": 1
+   "name": "🐂｜红牛｜短剧",
+   "type": 1,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "searchable": 1
   },
   {
    "key": "s0006",
-   "name": "👀｜好看｜短剧",
-   "type": 3,
-   "api": "csp_ShortHaokan",
-   "genre": "shortdrama",
-   "searchable": 1,
-   "quickSearch": 1
-  },
-  {
-   "key": "s0007",
-   "name": "🧧｜围观｜短剧",
-   "type": 3,
-   "api": "csp_ShortWeiguan",
-   "genre": "shortdrama",
-   "searchable": 1,
-   "quickSearch": 1
-  },
-  {
-   "key": "s0008",
-   "name": "😄｜哈哈｜短剧",
-   "type": 3,
-   "api": "csp_Djtt",
-   "searchable": 1,
-   "quickSearch": 1
+   "name": "🦊｜火狐｜短剧",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "searchable": 1
   }
  ]
 }
