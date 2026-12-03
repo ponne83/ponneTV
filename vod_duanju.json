@@ -2,44 +2,51 @@
  "sites": [
   {
    "key": "s0001",
-   "name": "🥑｜量子｜短剧",
+   "name": "🥑量子短剧",
    "type": 1,
    "api": "https://lzizy1.com/api.php/provide/vod/",
    "searchable": 1
   },
   {
    "key": "s0002",
-   "name": "💝｜分享迷你｜短剧",
-   "type": 1,
-   "api": "http://qp.69mini.com/api.php/provide/vod/",
-   "searchable": 1
-  },
-  {
-   "key": "s0003",
-   "name": "💖｜U酷｜短剧",
-   "type": 1,
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/",
-   "searchable": 1
-  },
-  {
-   "key": "s0004",
-   "name": "🎏｜百度｜短剧",
+   "name": "🎏百度短剧",
    "type": 1,
    "api": "https://api.apibdzy.com/api.php/provide/vod/",
    "searchable": 1
   },
   {
-   "key": "s0005",
-   "name": "🐂｜红牛｜短剧",
+   "key": "s0003",
+   "name": "影视•非凡短剧",
+   "type": 1,
+   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "searchable": 1
+  },
+  {
+   "key": "s0004",
+   "name": "🐂红牛短剧",
    "type": 1,
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "searchable": 1
   },
   {
-   "key": "s0006",
-   "name": "🦊｜火狐｜短剧",
+   "key": "s0005",
+   "name": "🦊火狐短剧",
    "type": 1,
    "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "searchable": 1
+  },
+  {
+   "key": "s0006",
+   "name": "⚡360短剧",
+   "type": 1,
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "searchable": 1
+  },
+  {
+   "key": "s0007",
+   "name": "💝分享爬虫短剧",
+   "type": 1,
+   "api": "https://dy.7772888.xyz/api.php/tvbox",
    "searchable": 1
   }
  ]
