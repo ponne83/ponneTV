@@ -127,6 +127,14 @@
   {
    "name": "2hacc",
    "url": "https://raw.githubusercontent.com/2hacc/TVBox/main/oktv.json"
+  },
+  {
+   "name": "⚡聚合┃14站",
+   "url": "https://ponne83.github.io/ponneTV/vod_one.json"
+  },
+  {
+   "name": "⚡短剧┃7源",
+   "url": "https://ponne83.github.io/ponneTV/vod_duanju.json"
   }
  ],
  "lives": [
